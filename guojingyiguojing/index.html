@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精一国精二二_国精一品国精二二_国精系列产品中心</title>
+<meta name="description" content="国精一国精二二品牌官方站，介绍国精一品与国精二二三款产品的选材标准、工艺解析、型号对比与应用场景，提供选购建议与在线咨询。">
+<meta name="keywords" content="国精一,国精二二,国精一品,国精系列">
+<meta name="theme-color" content="#123c4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123c4a'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23e9b949' font-family='sans-serif'%3E国%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#123c4a;
+  --brand-2:#1a5567;
+  --brand-3:#0d2f3a;
+  --accent:#e9b949;
+  --accent-2:#f6d685;
+  --ink:#1c2a30;
+  --ink-2:#41555e;
+  --ink-3:#6b7d85;
+  --line:#d7e0e3;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,60,74,.10);
+  --shadow-hover:0 16px 40px rgba(18,60,74,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,60,74,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(233,185,73,.25);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:4.25rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  color:#fff;font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+}
+.logo-mark{
+  width:2.25rem;height:2.25rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#c98f1b);
+  color:var(--brand-3);display:grid;place-items:center;
+  font-size:1.1rem;font-weight:800;
+}
+.logo small{
+  display:block;font-size:.62rem;font-weight:500;letter-spacing:.18em;
+  color:var(--accent-2);line-height:1.2;
+}
+.nav{display:flex;align-items:center;gap:.25rem;}
+.nav a{
+  color:#e7f0f3;font-size:.95rem;padding:.55rem .8rem;border-radius:8px;
+  transition:background .25s,color .25s;
+}
+.nav a:hover{background:rgba(233,185,73,.18);color:var(--accent-2);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12);}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 82% -10%,rgba(233,185,73,.22),transparent 60%),
+    linear-gradient(160deg,#0f3441 0%,#16495a 55%,#1d5b6d 100%);
+  color:#fff;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:4.5rem 0 4rem;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.14em;
+  color:var(--accent-2);border:1px solid rgba(233,185,73,.45);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.2rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);
+  letter-spacing:.02em;margin-bottom:1rem;
+}
+.hero h1 em{
+  font-style:normal;color:var(--accent);
+}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.1rem);color:#d6e5ea;
+  max-width:34rem;margin-bottom:1.8rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.9rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#1b2b31;box-shadow:0 8px 22px rgba(233,185,73,.32);}
+.btn-primary:hover{background:var(--accent-2);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.55rem;color:var(--accent-2);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#bcd2d9;letter-spacing:.05em;}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ===== sections ===== */
+section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;
+  color:var(--brand-2);font-weight:700;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-3);margin-bottom:.7rem;}
+.section-head p{color:var(--ink-2);font-size:.98rem;}
+
+/* value cards */
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.value-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:rgba(233,185,73,.6);}
+.value-icon{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f1f3,#d3e6ea);font-size:1.35rem;margin-bottom:.9rem;
+}
+.value-card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.5rem;}
+.value-card p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* products */
+.mint{background:#eef4f5;}
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;
+}
+.filter-bar input[type=search]{
+  flex:1 1 16rem;min-width:12rem;
+  padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.filter-bar input[type=search]::placeholder{color:var(--ink-3);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.product-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;position:relative;
+}
+.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.product-card .thumb{position:relative;overflow:hidden;background:#dfe9ec;}
+.product-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.product-card:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(18,60,74,.9);color:var(--accent-2);
+  font-size:.74rem;letter-spacing:.08em;padding:.28rem .7rem;border-radius:999px;
+}
+.product-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.product-body h3{font-size:1.12rem;color:var(--brand-3);margin-bottom:.45rem;}
+.product-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1;}
+.spec-list{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem;}
+.spec-list span{
+  font-size:.76rem;color:var(--brand-2);background:#eaf2f4;
+  padding:.22rem .6rem;border-radius:6px;
+}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--brand);}
+.like-btn.is-liked{background:#fff6e2;border-color:var(--accent);color:#96690c;font-weight:600;}
+.fav-btn{
+  border:none;background:transparent;font-size:1.15rem;cursor:pointer;color:var(--ink-3);
+  transition:transform .2s,color .2s;line-height:1;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.18);}
+.fav-btn.is-fav{color:#d9534f;}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  display:none;
+}
+
+/* compare table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.92rem;}
+th,td{padding:.95rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#e9f1f3;color:var(--brand-3);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f7fbfc;}
+tbody tr:last-child td{border-bottom:none;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem 1.2rem;
+  border:1px solid var(--line);position:relative;transition:box-shadow .25s,transform .25s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.7rem;font-weight:800;color:rgba(233,185,73,.85);
+  display:block;margin-bottom:.5rem;letter-spacing:.02em;
+}
+.step h3{font-size:1rem;color:var(--brand);margin-bottom:.45rem;}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* story */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.story-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.story-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.story h2{font-size:clamp(1.35rem,2.4vw,1.8rem);color:var(--brand-3);margin-bottom:.9rem;}
+.story p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem;}
+.story-quote{
+  border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1rem;
+  color:var(--brand);font-size:.95rem;margin-top:1.1rem;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:rgba(233,185,73,.75);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;background:transparent;border:none;cursor:pointer;
+  text-align:left;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-3);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f6fafb;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1.1rem;}
+
+/* contact */
+.contact-card{
+  background:linear-gradient(150deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 46px rgba(18,60,74,.28);
+}
+.contact-card h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin-bottom:.8rem;}
+.contact-card p{color:#cfe0e5;font-size:.94rem;margin:0 0 1.3rem;}
+.contact-info li{font-size:.92rem;color:#d9e8ec;margin-bottom:.5rem;display:flex;gap:.6rem;}
+.contact-info b{color:var(--accent-2);font-weight:600;min-width:4.5rem;display:inline-block;}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+
+/* footer */
+.site-footer{background:var(--brand-3);color:#b7ccd3;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a{color:#b7ccd3;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:var(--accent-2);}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa7ae;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(18,60,74,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+  border:1px solid rgba(233,185,73,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:var(--accent-2);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:all .3s;z-index:98;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-2);}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3.2rem 0 3rem;gap:2rem;}
+  .hero-media{order:-1;}
+  .value-grid{grid-template-columns:repeat(2,1fr);}
+  .product-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .story{grid-template-columns:1fr;gap:1.6rem;}
+  .contact-card{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .nav{
+    position:absolute;top:4.25rem;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--brand-3);border-bottom:1px solid rgba(233,185,73,.3);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1rem;
+  }
+  .nav.open{max-height:22rem;padding:.5rem 1rem 1rem;}
+  .nav a{padding:.8rem .4rem;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0;}
+  .section-head{margin-bottom:1.6rem;}
+  section{padding:2.8rem 0;}
+  .value-grid{grid-template-columns:1fr;}
+  .product-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .contact-card{padding:2rem 1.3rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.12rem;}
+  .logo-mark{width:2rem;height:2rem;font-size:1rem;}
+  .btn{width:100%;}
+  .hero-actions{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国精一 国精二二 品牌首页">
+      <span class="logo-mark" aria-hidden="true">国</span>
+      <span>国精一<small>GUOJING · SERIES</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#values">品牌主张</a>
+      <a href="#products">产品中心</a>
+      <a href="#compare">型号对比</a>
+      <a href="#craft">工艺解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">咨询合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">国精系列 · 2026 年度产品线</span>
+        <h1 id="heroTitle">国精一国精二二：<em>国精一品</em>与国精二二的双线之选</h1>
+        <p class="lead">国精一 与 国精二二，共同构成国精系列的核心产品线。前者延续国精一品多年积累的稳定品质与细节工艺，后者面向新场景需求升级结构与体验，让不同使用习惯的人都能找到合适的型号。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品矩阵</a>
+          <a class="btn btn-ghost" href="#contact">获取选型建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>主力型号</span></div>
+          <div><strong>12</strong><span>项检测流程</span></div>
+          <div><strong>20+</strong><span>应用场景</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80" alt="国精一与国精二二产品在装配检测台上的实拍场景" loading="eager" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- values -->
+  <section id="values" aria-labelledby="valuesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BRAND CLAIM</span>
+        <h2 id="valuesTitle">国精一 国精二二 的四个坚持</h2>
+        <p>一个系列要经得起长期使用，靠的不是单一卖点，而是每一步标准都可以被复述、被验证。国精一品与国精二二共享同一套品控体系，差异只体现在针对不同用途的结构取舍上。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">◆</div>
+          <h3>选材可追溯</h3>
+          <p>国精一与国精二二的核心部件均标注批次，原料来源、入库时间、检验人员三项信息完整留档，便于后续复核。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">◈</div>
+          <h3>结构可验证</h3>
+          <p>每一款国精系列产品在出厂前都会完成结构强度、耐久度与装配精度检测，检测结果与型号编号绑定。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">◇</div>
+          <h3>体验可延展</h3>
+          <p>配件体系通用，国精一品与国精二二可以共用大部分附件，降低后期维护与替换的成本和麻烦。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">◉</div>
+          <h3>服务可持续</h3>
+          <p>咨询、选型、售后由同一接口人跟进，避免出现信息断层。国精系列产品均提供清晰的维护周期建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- products -->
+  <section id="products" class="mint" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PRODUCT LINE</span>
+        <h2 id="productsTitle">国精系列产品中心</h2>
+        <p>按使用强度与场景偏好快速筛选，也可以直接输入型号或关键词查找。每一款产品页都标注了适合人群与典型使用方式，帮助国精一 国精二二的潜在用户缩短决策路径。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="产品筛选">
+        <input type="search" id="searchInput" placeholder="搜索型号、关键词，如：国精一、国精二二、国精一品" aria-label="搜索产品">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="one" type="button">国精一</button>
+        <button class="chip" data-filter="two" type="button">国精二二</button>
+        <button class="chip" data-filter="pin" type="button">国精一品</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-cat="one pin" data-name="国精一 国精一品 经典款 稳定 家用 标准">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="国精一国精一品经典款产品细节展示图" loading="lazy" width="800" height="500">
+            <span class="badge">国精一 · 经典</span>
+          </div>
+          <div class="product-body">
+            <h3>国精一品 · 经典款</h3>
+            <p>面向长期稳定使用的标准配置，结构成熟、维护简单，适合第一次接触国精系列、希望一步到位的用户。</p>
+            <div class="spec-list"><span>低维护</span><span>通用配件</span><span>标准装配</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="86" aria-pressed="false">👍 有用 <b>86</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精一品经典款" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="two" data-name="国精二二 升级款 强化结构 高频使用 场景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80" alt="国精二二升级款在工作室中高频使用场景图" loading="lazy" width="800" height="500">
+            <span class="badge">国精二二 · 升级</span>
+          </div>
+          <div class="product-body">
+            <h3>国精二二 · 强化款</h3>
+            <p>在经典结构基础上强化关键受力部位，面向使用频次较高的用户，长时间运行下的稳定性表现更从容。</p>
+            <div class="spec-list"><span>强化结构</span><span>高频适配</span><span>耐久提升</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="132" aria-pressed="false">👍 有用 <b>132</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精二二强化款" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="one pin" data-name="国精一品 轻享款 入门 便携 紧凑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="国精一品轻享款紧凑型设计与摆放效果图" loading="lazy" width="800" height="500">
+            <span class="badge">国精一品 · 轻享</span>
+          </div>
+          <div class="product-body">
+            <h3>国精一品 · 轻享款</h3>
+            <p>机身更紧凑、上手门槛更低，适合空间有限或初次尝试国精系列的场景，保留国精一的核心品质标准。</p>
+            <div class="spec-list"><span>紧凑体积</span><span>易上手</span><span>入门友好</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="64" aria-pressed="false">👍 有用 <b>64</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精一品轻享款" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="two" data-name="国精二二 专业款 多用途 扩展 配件">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="国精二二专业款配合扩展配件使用的实拍图" loading="lazy" width="800" height="500">
+            <span class="badge">国精二二 · 专业</span>
+          </div>
+          <div class="product-body">
+            <h3>国精二二 · 专业款</h3>
+            <p>针对多用途场景设计，扩展接口更丰富，可与国精系列通用配件组合使用，适合有明确工作流需求的用户。</p>
+            <div class="spec-list"><span>扩展接口</span><span>多用途</span><span>组合灵活</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="98" aria-pressed="false">👍 有用 <b>98</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精二二专业款" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="one two" data-name="国精一 国精二二 通用配件包 维护 替换">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80" alt="国精一与国精二二通用配件包的分类摆放图" loading="lazy" width="800" height="500">
+            <span class="badge">系列通用</span>
+          </div>
+          <div class="product-body">
+            <h3>国精 · 通用配件包</h3>
+            <p>同时适配国精一与国精二二的常用配件组合，一次备齐高频易损件，减少后期逐一采购的时间成本。</p>
+            <div class="spec-list"><span>双线通用</span><span>易损备件</span><span>成套收纳</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="57" aria-pressed="false">👍 有用 <b>57</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精通用配件包" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="pin" data-name="国精一品 定制款 专属 刻印 礼盒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="国精一品定制款礼盒包装与产品细节图" loading="lazy" width="800" height="500">
+            <span class="badge">国精一品 · 定制</span>
+          </div>
+          <div class="product-body">
+            <h3>国精一品 · 定制款</h3>
+            <p>支持刻印与礼盒包装，适合作为长期陪伴型选择或赠送用途，国精一品的细节质感在定制版本中进一步放大。</p>
+            <div class="spec-list"><span>专属刻印</span><span>礼盒包装</span><span>细节升级</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="75" aria-pressed="false">👍 有用 <b>75</b></button>
+              <button class="fav-btn" type="button" aria-label="收藏国精一品定制款" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result" id="noResult">没有找到匹配的国精系列产品，试试“国精一”“国精二二”或“国精一品”等关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- compare -->
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">MODEL COMPARISON</span>
+        <h2 id="compareTitle">国精一品与国精二二怎么选</h2>
+        <p>两款产品并非简单的高低之分，而是在使用强度、扩展能力和上手难度上各有侧重。下表从常见维度做横向对照，便于快速定位更适合自己的那一款。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">国精一、国精二二与国精一品型号对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">国精一品 · 经典款</th>
+              <th scope="col">国精一 · 轻享款</th>
+              <th scope="col">国精二二 · 强化款</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">定位</th>
+              <td>长期稳定使用</td>
+              <td>入门与空间受限</td>
+              <td>高频与强化需求</td>
+            </tr>
+            <tr>
+              <th scope="row">结构特点</th>
+              <td>标准装配，维护简单</td>
+              <td>紧凑机身，便于摆放</td>
+              <td>关键部位强化处理</td>
+            </tr>
+            <tr>
+              <th scope="row">扩展能力</th>
+              <td>支持通用配件</td>
+              <td>基础配件支持</td>
+              <td>扩展接口更丰富</td>
+            </tr>
+            <tr>
+              <th scope="row">适合人群</th>
+              <td>重视品质稳定性的用户</td>
+              <td>首次接触国精系列的用户</td>
+              <td>有明确工作流需求的用户</td>
+            </tr>
+            <tr>
+              <th scope="row">维护周期建议</th>
+              <td>常规周期检查</td>
+              <td>常规周期检查</td>
+              <td>缩短周期重点检查</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- craft -->
+  <section id="craft" class="mint" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CRAFT &amp; PROCESS</span>
+        <h2 id="craftTitle">从选料到交付的四道把关</h2>
+        <p>国精一 国精二二能维持一致的品质表现，依靠的是把每个环节的责任固定下来。以下四道关卡贯穿整个交付流程，任何一环未通过都不会进入下一阶段。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>来料核验</h3>
+          <p>核对批次与规格一致性，抽检外观与关键参数，记录结果并归档，确保国精一品与国精二二用料标准统一。</p>
+        </article>
+        <article class="step">
+          <h3>装配校准</h3>
+          <p>依照型号对应的装配手册执行，完成精度校准后进行首件确认，确认无误才允许批量装配。</p>
+        </article>
+        <article class="step">
+          <h3>老化测试</h3>
+          <p>模拟连续使用环境运行测试，观察稳定性与异常波动，国精二二强化款在此环节会追加更高强度测试。</p>
+        </article>
+        <article class="step">
+          <h3>出厂复核</h3>
+          <p>逐台复核功能与外观，贴附型号与批次标识，附带维护说明与配件清单，确保交付信息完整可查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="国精系列研发与品控团队在讨论国精二二改进方案" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="eyebrow">SERIES STORY</span>
+        <h2 id="storyTitle">国精一 国精二二 的由来</h2>
+        <p>最初，国精一 只需要回答一个问题：怎样让一款产品在长期使用中依然保持稳定的手感与表现。这个答案逐渐沉淀为国精一品，成为整个系列的基准线。</p>
+        <p>随着使用场景变得更丰富，单一配置难以覆盖所有需求。于是国精二二 出现了：它不是替代，而是补充——在保留国精系列品质标准的前提下，把结构与扩展能力向更高频、更复杂的使用方式推进。</p>
+        <p>如今，国精一 与 国精二二 并行存在，共同构成完整的产品层次。用户可以先从轻享款开始，也可以直接选择强化款，后续都可以在同一配件体系内平滑衔接。</p>
+        <p class="story-quote">“型号可以选，标准不能降。”这是国精系列在每一次产品决策里反复确认的一条底线。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" class="mint" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于国精一 国精二二 的常见问题</h2>
+        <p>以下是用户在选型与使用过程中最常提出的疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精一与国精二二的核心区别是什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>简而言之，国精一强调稳定与通用，适用于大多数日常场景；国精二二在关键结构上做了强化，扩展接口也更多，适合使用频次更高或有明确工作流需求的用户。两者共享同一套品控与配件体系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精一品与国精一是什么关系？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国精一品是国精一系列中的经典定位名称，代表这套体系中最成熟、最被验证的配置方向。提及国精一品时，通常指国精一经典款与定制款这两个版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">配件可以在国精一与国精二二之间通用吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。系列通用配件包同时适配两条产品线，除了个别针对扩展接口的专用附件外，大部分高频易损件与常规附件都可以互相兼容，方便后续替换与升级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精二二的维护频率需要更高吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国精二二强化款面向高频使用场景，建议适当缩短检查周期，重点关注受力部件与扩展接口的紧固状态。具体周期可在咨询时结合使用强度给出参考建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认自己该选哪一款？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先判断两点：使用频次是否明显偏高，以及是否需要组合扩展。如果两者都不突出，国精一品经典款足够稳妥；如果其中任意一点成立，国精二二强化款或专业款会更合适。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <span class="eyebrow" style="color:var(--accent-2)">CONTACT</span>
+          <h2 id="contactTitle">让国精系列帮你做出更清晰的选择</h2>
+          <p>不确定国精一品与国精二二哪款更适合？把使用场景、频次与偏好告诉我们，会得到一份针对性的选型对照建议，而不只是一句推荐。</p>
+          <div class="contact-actions">
+            <button class="btn btn-primary" type="button" id="copyBtn">复制咨询链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+          </div>
+        </div>
+        <ul class="contact-info">
+          <li><b>品牌名称</b>国精一 · 国精系列</li>
+          <li><b>产品线</b>国精一品 / 国精二二</li>
+          <li><b>服务时间</b>工作日 9:00 - 18:00</li>
+          <li><b>选型协助</b>在线提交使用场景描述</li>
+          <li><b>配件支持</b>系列通用配件包常备</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国精一 国精二二</h4>
+        <p style="font-size:.9rem;color:#9fb6bd;margin:0 0 .9rem;">国精系列品牌站，聚焦国精一品与国精二二两条产品线的选材标准、工艺解析与选型建议，帮助用户做出更清晰的决定。</p>
+        <ul>
+          <li><a href="#values">品牌主张</a></li>
+          <li><a href="#products">产品中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#compare">型号对比</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">咨询合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <ul>
+          <li><a href="#products">国精一品 经典款</a></li>
+          <li><a href="#products">国精一 轻享款</a></li>
+          <li><a href="#products">国精二二 强化款</a></li>
+          <li><a href="#products">国精 通用配件包</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精一 国精二二 品牌站 · 内容仅供参考</span>
+      <span>关注国精系列 · 选型不迷路</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 产品搜索 + 标签筛选 */
+  var grid=document.getElementById('productGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.product-card'));
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var name=(card.getAttribute('data-name')||'')+' '+(card.textContent||'');
+      var catOk=activeFilter==='all'||cat.indexOf(activeFilter)>-1;
+      var kwOk=kw===''||name.toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    noResult.style.display=shown===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilter,120);
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('is-liked');
+      var num=parseInt(btn.getAttribute('data-likes'),10);
+      var target=btn.querySelector('b');
+      if(liked){
+        target.textContent=String(num+1);
+        btn.setAttribute('aria-pressed','true');
+        showToast('已标记为“有用”');
+      }else{
+        target.textContent=String(num);
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消“有用”标记');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var fav=btn.classList.toggle('is-fav');
+      btn.textContent=fav?'★':'☆';
+      btn.setAttribute('aria-pressed',fav?'true':'false');
+      showToast(fav?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('咨询链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('咨询链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,text:'国精一 国精二二 品牌站',url:url})
+        .then(function(){showToast('分享已发出');})
+        .catch(function(){showToast('已取消分享');});
+    }else{
+      showToast('当前浏览器不支持直接分享，可复制链接后发送');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"国精一 国精二二",
+      "url":"https://example.com/",
+      "description":"国精一 国精二二品牌官方站，介绍国精一品与国精二二产品的选材标准、工艺解析、型号对比与应用场景。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"国精一 国精系列",
+      "url":"https://example.com/",
+      "brand":{
+        "@type":"Brand",
+        "name":"国精一",
+        "alternateName":["国精二二","国精一品"]
+      }
+    },
+    {
+      "@type":"ItemList",
+      "name":"国精系列产品中心",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"国精一品 经典款"},
+        {"@type":"ListItem","position":2,"name":"国精一 轻享款"},
+        {"@type":"ListItem","position":3,"name":"国精二二 强化款"},
+        {"@type":"ListItem","position":4,"name":"国精二二 专业款"},
+        {"@type":"ListItem","position":5,"name":"国精 通用配件包"},
+        {"@type":"ListItem","position":6,"name":"国精一品 定制款"}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"国精一与国精二二的核心区别是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"国精一强调稳定与通用，国精二二在关键结构上做了强化，扩展接口更多，两者共享同一套品控与配件体系。"}
+        },
+        {
+          "@type":"Question",
+          "name":"配件可以在国精一与国精二二之间通用吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，系列通用配件包同时适配两条产品线，大部分常规附件可以互相兼容。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
